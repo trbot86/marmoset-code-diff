@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+
+# Local run artifacts
+debug/
+downloads/
+
+# Local secret/session state (outside repo by default, but guard anyway)
+*.enc
+playwright_state.json
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Private local reference pages
+_example_pages/

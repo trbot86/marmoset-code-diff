@@ -1,0 +1,5 @@
+requests>=2.0
+beautifulsoup4>=4.0
+cryptography>=42.0
+# Optional (for web automation):
+playwright>=1.0

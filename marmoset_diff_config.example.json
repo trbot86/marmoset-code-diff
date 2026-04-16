@@ -1,0 +1,6 @@
+{
+  "assignment_link_regex": "a1|assignment\\s*1",
+  "student_link_regex": "first|last",
+  "solution_link_regex": "solution|canonical|staff",
+  "download_link_regex": "download|zip|submission"
+}
